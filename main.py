@@ -1,7 +1,3 @@
-#Nome: Yure Da Conceição Santos
-#matricula: 202515201
-
-
 import csv
 from datetime import datetime, timedelta
 
